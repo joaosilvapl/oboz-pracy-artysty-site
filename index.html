@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <title>Obóz pracy artysty</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        font-family: Arial, sans-serif;
+        background-image: url("labor-camp-background.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        color: #fff;
+      }
+
+      .content {
+        padding: 2rem 3rem;
+        background: rgba(0, 0, 0, 0.55);
+        border-radius: 12px;
+        text-align: center;
+      }
+
+      .cards {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        align-items: stretch;
+        flex-wrap: wrap;
+        margin-top: 1.25rem;
+      }
+
+      .card {
+        padding: 1rem 1.25rem;
+        color: #222;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+        text-align: left;
+        line-height: 1.6;
+        flex: 0 0 calc(25% - 1rem);
+        min-width: 220px;
+        max-width: 280px;
+        min-height: 120px;
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+      }
+
+      .card--rose { background: #f8dfe6; }
+      .card--mint { background: #dff5e9; }
+      .card--lavender { background: #e8def8; }
+      .card--peach { background: #fde7d8; }
+      .card--sky { background: #dfeefc; }
+      .card--cream { background: #f7f0d8; }
+      .card--sage { background: #e1efe2; }
+      .card--lilac { background: #f2dff7; }
+      .card--apricot { background: #fce4d6; }
+      .card--sand { background: #efe4d0; }
+      .card--aqua { background: #dff6f4; }
+      .card--blush { background: #f9e5eb; }
+      .card--mauve { background: #e9dceb; }
+      .card--butter { background: #f8f1c9; }
+      .card--mist { background: #eaf3f1; }
+
+      .card-icon {
+        width: 38px;
+        height: 38px;
+        color: #8b1e3f;
+        flex-shrink: 0;
+      }
+
+      .card-icon svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+
+      .card-icon img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: contain;
+      }
+
+      .card-icon .stroke {
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .card-icon .fill {
+        fill: currentColor;
+      }
+
+      @media (max-width: 768px) {
+        .content {
+          padding: 1rem;
+          width: min(100%, 480px);
+          box-sizing: border-box;
+        }
+
+        .cards {
+          flex-direction: column;
+          align-items: center;
+          gap: 1rem;
+        }
+
+        .summary,
+        .history-card,
+        .card {
+          max-width: 100%;
+          width: 100%;
+          box-sizing: border-box;
+          flex: none;
+          align-self: auto;
+          margin: 0 auto;
+        }
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 1rem;
+        background: rgba(255, 255, 255, 0.95);
+        color: #000;
+      }
+
+      th,
+      td {
+        border: 1px solid #ccc;
+        padding: 0.75rem;
+        text-align: left;
+      }
+
+      th {
+        background: #f2f2f2;
+      }
+
+      .summary,
+      .history-card {
+        padding: 1rem 1.25rem;
+        background: rgba(255, 255, 255, 0.92);
+        color: #222;
+        border-radius: 10px;
+        display: block;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+        text-align: left;
+        line-height: 1.6;
+        flex: 1 1 280px;
+        max-width: 320px;
+      }
+
+      .summary strong,
+      .history-label {
+        display: block;
+        margin-bottom: 0.4rem;
+        font-size: 1.05rem;
+        color: #8b1e3f;
+      }
+      
+      /* Ensure mobile overrides win (placed after base rules) */
+      @media (max-width: 768px) {
+        .cards {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .summary,
+        .history-card {
+          flex: none !important;
+          max-width: 100% !important;
+          width: auto !important;
+          margin: 0 auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="content">
+      <h1>Dzienny reżim obozu pracy artysty</h1>
+
+      <div class="cards">
+        <div class="card card--rose">
+          <div class="card-icon" aria-hidden="true">
+            <img src="alarmclock.svg" alt="" />
+          </div>
+          <div>1. Budzik dzwoni o 7:00. Drzemka. Drzemka. Drzemka. Pobudka o 9:00 — jak co dzień, prosto z okopów.</div>
+        </div>
+        <div class="card card--mint">
+          <div class="card-icon" aria-hidden="true">
+            <img src="breakfast.svg" alt="" />
+          </div>
+          <div>2. Solidne śniadanie. Organizm trzeba przygotować na nadchodzący trud.</div>
+        </div>
+        <div class="card card--lavender">
+          <div class="card-icon" aria-hidden="true">
+            <img src="mobilephone.svg" alt="" />
+          </div>
+          <div>3. Scrollowanie Instagrama — to się liczy jako "research".</div>
+        </div>
+        <div class="card card--peach">
+          <div class="card-icon" aria-hidden="true">
+            <img src="manicure.svg" alt="" />
+          </div>
+          <div>4. Pilna sprawa zawodowa: manikiur.</div>
+        </div>
+        <div class="card card--sky">
+          <div class="card-icon" aria-hidden="true">
+            <img src="brain.svg" alt="" />
+          </div>
+          <div>5. Heroiczna próba skupienia się na pisaniu. Czas trwania: 2,5 godziny. Efekt: zero.</div>
+        </div>
+        <div class="card card--cream">
+          <div class="card-icon" aria-hidden="true">
+            <img src="lunch.svg" alt="" />
+          </div>
+          <div>6. Głód. Ciało domaga się przerwy po tak wyczerpującym poranku.</div>
+        </div>
+        <div class="card card--sage">
+          <div class="card-icon" aria-hidden="true">
+            <img src="coffee.svg" alt="" />
+          </div>
+          <div>7. Kawa na balkonie — najlepiej, póki nie pada, bo praca twórcza wymaga odpowiednich warunków atmosferycznych.</div>
+        </div>
+        <div class="card card--lilac">
+          <div class="card-icon" aria-hidden="true">
+            <img src="hourglass.svg" alt="" />
+          </div>
+          <div>8. Panika: już 14:00, a strona nadal pusta. To musi być blokada twórcza, a nie, na przykład, pięć godzin prokrastynacji.</div>
+        </div>
+        <div class="card card--apricot">
+          <div class="card-icon" aria-hidden="true">
+            <img src="keyboard.svg" alt="" />
+          </div>
+          <div>9. Właściwa praca: siadam do laptopa. Piszę przez całe 2 godziny. Ktoś powinien mi wystawić order.</div>
+        </div>
+        <div class="card card--sand">
+          <div class="card-icon" aria-hidden="true">
+            <img src="hammock.svg" alt="" />
+          </div>
+          <div>10. Po takim wysiłku należy się drzemka.</div>
+        </div>
+        <div class="card card--aqua">
+          <div class="card-icon" aria-hidden="true">
+            <img src="bike.svg" alt="" />
+          </div>
+          <div>11. Robi się późno — trzeba jeszcze zdążyć na rower przed zachodem słońca. Priorytety.</div>
+        </div>
+        <div class="card card--blush">
+          <div class="card-icon" aria-hidden="true">
+            <img src="conversation.svg" alt="" />
+          </div>
+          <div>12. Dzwoni koleżanka. Rozmowa trwa 1,5 godziny — prawie tyle, co dzisiejsza sesja pisania.</div>
+        </div>
+        <div class="card card--mauve">
+          <div class="card-icon" aria-hidden="true">
+            <img src="movie.svg" alt="" />
+          </div>
+          <div>13. Kolacja i serial. Zasłużony relaks po tak forsownym dniu.</div>
+        </div>
+        <div class="card card--butter">
+          <div class="card-icon" aria-hidden="true">
+            <img src="alarmclock.svg" alt="" />
+          </div>
+          <div>14. Dziś nie najlepiej poszło. Ale jutro na pewno się uda — wystarczy ustawić budzik na 6:00 (i nacisnąć drzemkę osiem razy).</div>
+        </div>
+        <div class="card card--mist">
+          <div class="card-icon" aria-hidden="true">
+            <img src="dream.svg" alt="" />
+          </div>
+          <div>15. Podcast do zaśnięcia. Koniec kolejnego dnia w obozie pracy artysty.</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
