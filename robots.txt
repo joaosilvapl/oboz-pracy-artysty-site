@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: http://oboz-pracy-artysty.pl/sitemap.xml
